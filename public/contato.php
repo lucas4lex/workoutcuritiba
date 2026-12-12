@@ -1,17 +1,18 @@
+<META HTTP-EQUIV="content-type" CONTENT="text/html;charset=iso-8859-1" />
 <? include ("include/cabeca.php"); ?>
 
 <h2>Fale Conosco</h2>
 <hr>
 
 <p>
-Entre em contato conosco! Preencha o formulário abaixo com seus dados
-e sua mensagem. Nossa equipe retornará assim que possível.
+Entre em contato conosco! Preencha o formulÃ¡rio abaixo com seus dados
+e sua mensagem. Nossa equipe retornarÃ¡ assim que possÃ­vel.
 </p>
 
 <table width="100%" cellpadding="10" cellspacing="0">
 <tr>
 
-    <!-- FORMULÁRIO -->
+    <!-- FORMULÃRIO -->
     <td width="70%" valign="top">
 
         <form method="post" action="index.php">
@@ -19,7 +20,7 @@ e sua mensagem. Nossa equipe retornará assim que possível.
             <table width="100%" cellpadding="8" cellspacing="0">
 
                 <tr bgcolor="#B9BB59">
-                    <td colspan="2"><b>FORMULÁRIO DE CONTATO</b></td>
+                    <td colspan="2"><b>FORMULÃRIO DE CONTATO</b></td>
                 </tr>
 
                 <tr>
@@ -51,8 +52,8 @@ e sua mensagem. Nossa equipe retornará assim que possível.
                     <td>
                         <select name="assunto" class="form-control" required>
                             <option value="">Selecione um assunto</option>
-                            <option value="Informações">Informações</option>
-                            <option value="Orçamento">Orçamento</option>
+                            <option value="InformaÃ§Ãµes">InformaÃ§Ãµes</option>
+                            <option value="OrÃ§amento">OrÃ§amento</option>
                             <option value="Suporte">Suporte</option>
                             <option value="Parcerias">Parcerias</option>
                             <option value="Outros">Outros</option>
@@ -72,7 +73,7 @@ e sua mensagem. Nossa equipe retornará assim que possível.
                 <tr>
                     <td colspan="2">
                         <input type="checkbox" name="privacidade" value="1" required>
-                        Li e concordo com a política de privacidade.
+                        Li e concordo com a polÃ­tica de privacidade.
                     </td>
                 </tr>
 
@@ -101,13 +102,13 @@ e sua mensagem. Nossa equipe retornará assim que possível.
         <h3>Infelizmente, estamos offline!</h3>
 
         <p>
-            No momento, nossa equipe não está disponível para atendimento
+            No momento, nossa equipe nÃ£o estÃ¡ disponÃ­vel para atendimento
             online pelo MSN.
         </p>
 
         <p>
-            Mas não se preocupe! Envie sua mensagem pelo formulário ao lado.
-            Retornaremos assim que possível.
+            Mas nÃ£o se preocupe! Envie sua mensagem pelo formulÃ¡rio ao lado.
+            Retornaremos assim que possÃ­vel.
         </p>
 
     </td>
